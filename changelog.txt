@@ -1,0 +1,4 @@
+changelog of the ANOVA Scilab Toolbox
+
+anova (0.1)
+	* first version
