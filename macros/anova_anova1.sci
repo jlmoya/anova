@@ -131,7 +131,7 @@ function [pval, f, df_b, df_w] = anova_anova1 (y, g,alpha)
     if (k == 1)
       error ("anova_anova1: there should be at least 2 groups");
     else
-      group_label = s ([1, (matrix (i, 1, k-1) + 1)]);
+      group_label = s([1, (matrix(i, 1, k-1) + 1)]);
     end
     n=0
     group_count=zeros(1,k);
